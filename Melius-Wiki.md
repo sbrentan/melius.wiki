@@ -36,7 +36,7 @@ La struttura della repository sarà basata sul design Model-View-Controller (MVC
 Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte delle feature implementate avranno un loro branch dedicato. Questa tecnica permette lo sviluppo in parallelo di una feature senza compromettere il codice sul main branch che conterrà solo codice funzionante.
 
 ## Backlog del Prodotto
-Vedi [Milestone #4](...)
+Vedi [Milestone #4](https://github.com/sbrentan/melius/documents/Milestone_4.pdf)
 
 ## Definizione di "Done"
 * Il codice è commentato adeguatamente

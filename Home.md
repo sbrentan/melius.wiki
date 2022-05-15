@@ -37,6 +37,10 @@ Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte
 ## Backlog del Prodotto
 In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di demo e di stima.
 
+**N.B.** Il campo importanza nel backlog del prodotto è stato inteso nel seguente modo:
+* 1 = priorità più bassa
+* 10 = priorità più alta
+
 | ID| Nome | User Story | Demo | Importanza | Stima | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
 | 1 | Log in | Come utente, vorrei potermi registrare o accedere al servizio per sfruttare tutte le sue funzionalità | Dal form di registrazione / login, dopo aver inserito le informazioni richieste e aver premuto il pulsante Registra / Login, vengo rediretto alla homepage da loggato | 9 | ... |

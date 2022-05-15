@@ -83,5 +83,6 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 ## Retrospettiva dello Sprint
 [commentare conclusione meeting, cosa ha funzionato e cosa no, dinamiche del gruppo, spunti per prossimo sprint]
 
+***
 
 

@@ -1,18 +1,17 @@
 # Introduzione
 
 ## Membri del team
-| Nome | Cognome | Email | Github Account |
+| Nome | Cognome | Matricola | Github Account |
 | ---------- | -------- | --------- | --------- |
-| Simone | Brentan | simone.brentan@studenti.unitn.it | [sbrentan](https://github.com/sbrentan) |
-| Matteo | Costalonga | matteo.costalonga@studenti.unitn.it | [wamuumu](https://github.com/wamuumu) |
-| Giovanni | Lanaro| giovanni.lanaro-2@studenti.unitn.it | [lennyisNaN](https://github.com/lennyisNaN) |
-| Alex | Reichert | alex.reichert@studenti.unitn.it | [Faerye0](https://github.com/Faerye0) |
+| Simone | Brentan | 209151 | [sbrentan](https://github.com/sbrentan) |
+| Matteo | Costalonga | 209131 | [wamuumu](https://github.com/wamuumu) |
+| Giovanni | Lanaro| 209129 | [lennyisNaN](https://github.com/lennyisNaN) |
+| Alex | Reichert | 209125 | [Faerye0](https://github.com/Faerye0) |
 
 ## Idea del progetto
 Il progetto è ideato per facilitare la compravendita di libri usati, agevolando gli studenti nella ricerca e nell’acquisto dei libri di testo per il nuovo anno scolastico. Si prevede come obiettivo la realizzazione di un servizio web per ottimizzare il processo di compravendita di libri usati per una scuola. Il servizio proposto offre la possibilità di poter preordinare i vari libri, mentre la raccolta dei libri, la vendita e la consegna dei soldi verrà gestita dai responsabili direttamente all’interno del complesso scolastico. Il prezzo dei libri varia in base alla condizione dell’usato.
 
 ## Links utili
-* [Repository](https://github.com/sbrentan/melius)
 * Apiary
 * Heroku
 
@@ -36,7 +35,20 @@ La struttura della repository sarà basata sul design Model-View-Controller (MVC
 Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte delle feature implementate avranno un loro branch dedicato. Questa tecnica permette lo sviluppo in parallelo di una feature senza compromettere il codice sul main branch che conterrà solo codice funzionante.
 
 ## Backlog del Prodotto
-Vedi [Milestone #4](https://github.com/sbrentan/melius/documents/Milestone_4.pdf)
+In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di demo e di stima.
+
+| ID| Nome | User Story | Demo | Importanza | Stima | 
+| ---------- | -------- | --------- | --------- | --------- | --------- |
+| 1 | Log in | Come utente, vorrei potermi registrare o accedere al servizio per sfruttare tutte le sue funzionalità | ... | 9 | ... |
+| 2 | Log out | Come utente, vorrei potermi disconnettere dal sito in sicurezza, così che i miei dati restino al sicuro | ... | 7 | ... |
+| 3 | Richiesta informazioni | Come utente, vorrei poter contattare un responsabile del servizio per richiedere informazioni in caso di necessità | ... | 2 | ... |
+| 4 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | ... | 4 | ... |
+| 5 | Modifica profilo | Come utente, vorrei poter modificare i dati personali del mio profilo e rimuovere eventuali prenotazioni errate  | ... | 3 | ... |
+| 6 | Visualizzazione catalogo | Come utente, vorrei poter visualizzare il catalogo dei libri in vendita che eventualmente possono essere ordinati tramite filtri di ricerca | ... | 10 | ... |
+| 7 | Visualizzazione dettaglio libro | Come utente, vorrei poter visualizzare maggiori informazioni su uno specifico libro al quale sono interessato | ... | 5 | ... |
+| 8 | Prenotazione libro | Come utente, vorrei poter prenotare dei libri dopo essermi autenticato | ... | 8 | ... |
+| 9 | Info di contatto | Come utente, vorrei poter visualizzare le informazioni di contatto e gli orari di disponibilità del servizio | ... | 1 | ... |
+| 10 | Dashboard | Come amministratore, vorrei poter gestire dati relativi a libri in vendita e utenti | ... | 6 | ... |
 
 ## Definizione di "Done"
 * Il codice è commentato adeguatamente
@@ -49,6 +61,27 @@ Vedi [Milestone #4](https://github.com/sbrentan/melius/documents/Milestone_4.pdf
 
 # Sprint #1
 
-## Obiettivi dello sprint
+## Obiettivo dello sprint
+L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basilare, ma funzionante. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
+* Log in / Log out
+* Visualizzazione del catalogo
+* Prenotazione di un libro
+* Visualizzazione profilo
+
+## Sprint Planning
+[Aspetti rilevanti del meeting + link sprint backlog e burndown chart]
+
+## Test cases
+[Non ancora fatti]
+
+## Revisione dello Sprint
+[Commenta aspetti rilevanti del meeting: sezione demo del backlog e discussione succesiva al meeting]
+
+## Raffinazione del Backlog del Prodotto
+[Riportare variazione del product backlog + commenti inerenti]
+
+## Retrospettiva dello Sprint
+[commentare conclusione meeting, cosa ha funzionato e cosa no, dinamiche del gruppo, spunti per prossimo sprint]
+
 
 

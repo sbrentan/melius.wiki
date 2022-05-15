@@ -39,7 +39,7 @@ In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di 
 
 | ID| Nome | User Story | Demo | Importanza | Stima | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
-| 1 | Log in | Come utente, vorrei potermi registrare o accedere al servizio per sfruttare tutte le sue funzionalità | ... | 9 | ... |
+| 1 | Log in | Come utente, vorrei potermi registrare o accedere al servizio per sfruttare tutte le sue funzionalità | Dal form di registrazione / login, dopo aver inserito le informazioni richieste e aver premuto il pulsante Registra / Login, vengo rediretto alla homepage da loggato | 9 | ... |
 | 2 | Log out | Come utente, vorrei potermi disconnettere dal sito in sicurezza, così che i miei dati restino al sicuro | ... | 7 | ... |
 | 3 | Richiesta informazioni | Come utente, vorrei poter contattare un responsabile del servizio per richiedere informazioni in caso di necessità | ... | 2 | ... |
 | 4 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | ... | 4 | ... |

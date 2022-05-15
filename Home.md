@@ -62,7 +62,7 @@ In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di 
 # Sprint #1
 
 ## Obiettivo dello sprint
-L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basilare, ma funzionante. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
+L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basilare e funzionante. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
 * Log in / Log out
 * Visualizzazione del catalogo
 * Prenotazione di un libro

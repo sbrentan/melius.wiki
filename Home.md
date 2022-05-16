@@ -70,7 +70,6 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 * Log in / Log out
 * Visualizzazione del catalogo
 * Prenotazione di un libro
-* Visualizzazione profilo
 
 ## Sprint Planning
 [Aspetti rilevanti del meeting + link sprint backlog e burndown chart]

@@ -72,9 +72,10 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 * Prenotazione di un libro
 
 ## Sprint Planning
-[Aspetti rilevanti del meeting + link sprint backlog e burndown chart]
+Dal meeting è emerso che la parte di progettazione e di sviluppo delle API ha la priorità. La documentazione e lo sviluppo di un frontend per il servizio saranno le ultime parti a venire sviluppate. Si prevede alla fine dello Sprint #1 un testing generale del servizio.
 
-# Sprint Backlog
+Il backlog dello sprint e la relativa burndown char sono disponibili al seguente link:
+[Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1CjAxx0l3fHAq7lc2RQblDpH1WABBlxI5ZPnZ-tSSPTI/edit?usp=sharing)
 
 
 ## Test cases

@@ -24,12 +24,13 @@ La struttura della repository sarà basata sul design Model-View-Controller (MVC
 * documents/: – contiene documenti utili (e.g. Milestone #4)
 * app/: – contiene tutte le sottocartelle relative all'applicazione
   * controllers/: – definisce le varie routes e la loro logica
+     * api/: – contiene i controller che si interfacciano con il database e fornisco vari servizi
+     * ui/: – contiene i controller relativi al frontend dell'applicazione (render di pagine) 
   * middlewares/: – processa le richieste prima che vengano gestite dai controller
   * models/: – rappresenta i dati e implementa la logica per gestirli
   * public/: – contiene tutti i file statici come immagini o fogli di stile 
   * views/: – fornisce i template che sono rendirizzati dalle routes del controller
   * app.js – inizializza l'effettiva app e unisce il tutto insieme
-  * package.json – tiene traccia di tutti i pacchetti da cui l'applicazione dipende
 
 ## Strategia di Branching
 Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte delle feature implementate avranno un loro branch dedicato. Questa tecnica permette lo sviluppo in parallelo di una feature senza compromettere il codice sul main branch che conterrà solo codice funzionante.

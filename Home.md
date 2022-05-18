@@ -43,16 +43,16 @@ In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di 
 
 | ID| Nome | User Story | Demo | Importanza | Stima | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
-| 1 | Log in | Come utente, vorrei potermi registrare o accedere al servizio per sfruttare tutte le sue funzionalità | Dal form di registrazione / login, dopo aver inserito le informazioni richieste e aver premuto il pulsante Registra / Login, vengo rediretto alla homepage da loggato | 9 | ... |
-| 2 | Log out | Come utente, vorrei potermi disconnettere dal sito in sicurezza, così che i miei dati restino al sicuro | ... | 7 | ... |
-| 3 | Richiesta informazioni | Come utente, vorrei poter contattare un responsabile del servizio per richiedere informazioni in caso di necessità | ... | 2 | ... |
-| 4 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | ... | 4 | ... |
-| 5 | Modifica profilo | Come utente, vorrei poter modificare i dati personali del mio profilo e rimuovere eventuali prenotazioni errate  | ... | 3 | ... |
-| 6 | Visualizzazione catalogo | Come utente, vorrei poter visualizzare il catalogo dei libri in vendita che eventualmente possono essere ordinati tramite filtri di ricerca | ... | 10 | ... |
-| 7 | Visualizzazione dettaglio libro | Come utente, vorrei poter visualizzare maggiori informazioni su uno specifico libro al quale sono interessato | ... | 5 | ... |
-| 8 | Prenotazione libro | Come utente, vorrei poter prenotare dei libri dopo essermi autenticato | ... | 8 | ... |
-| 9 | Info di contatto | Come utente, vorrei poter visualizzare le informazioni di contatto e gli orari di disponibilità del servizio | ... | 1 | ... |
-| 10 | Dashboard | Come amministratore, vorrei poter gestire dati relativi a libri in vendita e utenti | ... | 6 | ... |
+| 1 | Log in | Come utente, vorrei potermi registrare o accedere al servizio per sfruttare tutte le sue funzionalità | Dal form di registrazione / login, dopo aver inserito le informazioni richieste e aver premuto il pulsante Registra / Login, vengo rediretto alla homepage da loggato | 9 | 10 |
+| 2 | Log out | Come utente, vorrei potermi disconnettere dal sito in sicurezza, così che i miei dati restino al sicuro | Tramite il pulsante Esci mi disconnetto dal servizio da qualsiasi pagina | 7 | 1 |
+| 3 | Richiesta informazioni | Come utente, vorrei poter contattare un responsabile del servizio per richiedere informazioni in caso di necessità | Dal form di richiesta informazioni, dopo aver inserito la propria email, il proprio nome e il messaggio, tramite il pulsante Invia Domanda si richiede l'informazione | 2 | 4 |
+| 4 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | Dopo aver cliccato sull'icona dell'utente, vengono mostrate le informazione inerenti all'utente loggato | 4 | 6 |
+| 5 | Modifica profilo | Come utente, vorrei poter modificare i dati personali del mio profilo e rimuovere eventuali prenotazioni errate  | Dopo avver cliccato sull'icona utente, si clicca sul pulsante Modifica Profilo e si inseriscono i nuovi dati | 3 | 6 |
+| 6 | Visualizzazione catalogo | Come utente, vorrei poter visualizzare il catalogo dei libri in vendita che eventualmente possono essere ordinati tramite filtri di ricerca | Dalla barra di navigazione, dopo aver cliccato Catalogo, si accede alla pagina del catalogo che mostra i libri in vendita i quali possono essere filtrati | 10 | 15 |
+| 7 | Visualizzazione dettaglio libro | Come utente, vorrei poter visualizzare maggiori informazioni su uno specifico libro al quale sono interessato | Dalla pagina di catalogo, è possibile cliccare su un libro per poter accedere alla pagina Dettaglio Libro che mostra informazioni inerenti al libro selezionato | 5 | 4 |
+| 8 | Prenotazione libro | Come utente, vorrei poter prenotare dei libri dopo essermi autenticato | Dalla pagina Dettaglio Libro, è possibile prenotare il libro selezionato tramite il pulsante Prenota, previa autenticazione | 8 | 3 |
+| 9 | Info di contatto | Come utente, vorrei poter visualizzare le informazioni di contatto e gli orari di disponibilità del servizio | Nella homepage del sito vengono mostrate le principali informazioni di contatto (e.g. orari, telefono, email, sede) | 1 | 1 |
+| 10 | Dashboard | Come amministratore, vorrei poter gestire dati relativi a libri in vendita e utenti | Se l'utente loggato è un amministratore, è possibile accedere alla pagina Dashboard che permette di gestire gli utenti e i libri | 6 | 20 |
 
 ## Definizione di "Done"
 * Il codice è commentato adeguatamente
@@ -73,6 +73,9 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 
 ## Sprint Planning
 [Aspetti rilevanti del meeting + link sprint backlog e burndown chart]
+
+# Sprint Backlog
+
 
 ## Test cases
 [Non ancora fatti]

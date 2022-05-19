@@ -12,7 +12,7 @@
 Il progetto è ideato per facilitare la compravendita di libri usati, agevolando gli studenti nella ricerca e nell’acquisto dei libri di testo per il nuovo anno scolastico. Si prevede come obiettivo la realizzazione di un servizio web per ottimizzare il processo di compravendita di libri usati per una scuola. Il servizio proposto offre la possibilità di poter preordinare i vari libri, mentre la raccolta dei libri, la vendita e la consegna dei soldi verrà gestita dai responsabili direttamente all’interno del complesso scolastico. Il prezzo dei libri varia in base alla condizione dell’usato.
 
 ## Links utili
-* Apiary
+* [Swagger API](https://app.swaggerhub.com/apis-docs/sbrentan/Melius/1.0.0)
 * Heroku
 
 ***

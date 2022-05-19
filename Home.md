@@ -80,10 +80,27 @@ Il backlog dello sprint e la relativa burndown char sono disponibili al seguente
 
 
 ## Test cases
-[Non ancora fatti]
+* Tutti i metodi che richiedono autenticazione e i corretti permessi devono rispondere con errore 401 Non autorizzato in caso di token non valido o mancante
+* POST /api/login con token errato o assente => 401
+* GET /api/users => array di utenti in formato json
+* POST /api/users con alcuni parametri mancanti => 400 richiesta errata
+* GET /api/users/:id => utente in formato json
+* GET-PUT-DELETE /api/users/:id con id errato => 404 utente non trovato
+* GET /api/users/:id/reservations => array di utenti in formato json
+* GET /api/users/:id/reservations/:id => utente in formato json
+* GET-DELETE /api/users/:uid/reservations/:rid con uid errato => 404 utente non trovato
+* GET-DELETE /api/users/:uid/reservations/:rid con rid errato => 404 prenotazione non trovata
+* GET /api/books => array di libri in formato json
+* POST /api/books con alcuni parametri mancanti => 400 richiesta errata
+* GET /api/books/:id => libro in formato json
+* GET-PUT-DELETE /api/books/:id con id errato => 404 libro non trovato
+* GET /api/copies => array di copie di libri in formato json
+* GET /api/copies/:id => copia di libro in formato json
+* GET-PUT-DELETE /api/copies/:id con id errato => 404 copie di libro non trovata
+
 
 ## Revisione dello Sprint
-[Commenta aspetti rilevanti del meeting: sezione demo del backlog e discussione succesiva al meeting]
+[Commenta aspetti rilevanti del meeting: sezione demo del backlog e discussione successiva al meeting]
 * branch ui --> gui
 
 ## Raffinazione del Backlog del Prodotto

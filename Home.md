@@ -84,6 +84,7 @@ Il backlog dello sprint e la relativa burndown char sono disponibili al seguente
 
 ## Revisione dello Sprint
 [Commenta aspetti rilevanti del meeting: sezione demo del backlog e discussione succesiva al meeting]
+* branch ui --> gui
 
 ## Raffinazione del Backlog del Prodotto
 [Riportare variazione del product backlog + commenti inerenti]

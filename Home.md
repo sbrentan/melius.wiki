@@ -71,6 +71,7 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 * Log in / Log out
 * Visualizzazione del catalogo
 * Prenotazione di un libro
+* Visualizzazione profilo
 
 ## Sprint Planning
 Dal meeting è emerso che la parte di progettazione e di sviluppo delle API ha la priorità. La documentazione e lo sviluppo di un frontend per il servizio saranno le ultime parti a venire sviluppate. Si prevede alla fine dello Sprint #1 un testing generale del servizio.

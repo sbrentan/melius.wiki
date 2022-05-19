@@ -28,7 +28,7 @@ La struttura della repository sarà basata sul design Model-View-Controller (MVC
      * ui/: – contiene i controller relativi al frontend dell'applicazione (render di pagine) 
   * middlewares/: – processa le richieste prima che vengano gestite dai controller
   * models/: – rappresenta i dati e implementa la logica per gestirli
-  * public/: – contiene tutti i file statici come immagini o fogli di stile 
+  * public/: – contiene tutti i file statici come immagini, fogli di stile e script 
   * views/: – fornisce i template che sono rendirizzati dalle routes del controller
   * app.js – inizializza l'effettiva app e unisce il tutto insieme
 

@@ -71,12 +71,11 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 * Log in / Log out
 * Visualizzazione del catalogo
 * Prenotazione di un libro
-* Visualizzazione profilo
 
 ## Sprint Planning
 Dal meeting è emerso che la parte di progettazione e di sviluppo delle API ha la priorità. La documentazione e lo sviluppo di un frontend per il servizio saranno le ultime parti a venire sviluppate. Si prevede alla fine dello Sprint #1 un testing generale del servizio.
 
-Il backlog dello sprint e la relativa burndown char sono disponibili al seguente link:
+Il backlog dello sprint e la relativa burndown chart sono disponibili al seguente link:
 [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1CjAxx0l3fHAq7lc2RQblDpH1WABBlxI5ZPnZ-tSSPTI/edit?usp=sharing)
 
 
@@ -105,6 +104,12 @@ Il backlog dello sprint e la relativa burndown char sono disponibili al seguente
 * branch ui --> gui
 
 ## Raffinazione del Backlog del Prodotto
+Durante lo sprint, ci siamo accorti che l'utente aveva la necessità di poter visualizzare il proprio profilo nel caso in cui volesse vedere le proprie informazioni o le proprie prenotazioni. Quindi abbiamo deciso di ampliare il backlog dello sprint inserendo la seguente user story nei goal dello sprint:
+
+| ID| Nome | User Story | Demo | Importanza | Stima | 
+| ---------- | -------- | --------- | --------- | --------- | --------- |
+| 1 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | Dopo aver cliccato sull'icona dell'utente, vengono mostrate le informazione inerenti all'utente loggato | 7 | 10 |
+
 [Riportare variazione del product backlog + commenti inerenti]
 
 ## Retrospettiva dello Sprint

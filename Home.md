@@ -97,6 +97,8 @@ Il backlog dello sprint e la relativa burndown chart sono disponibili al seguent
 * GET /api/copies/:id => copia di libro in formato json
 * GET-PUT-DELETE /api/copies/:id con id errato => 404 copie di libro non trovata
 
+[Test cases Sprint #1](https://docs.google.com/spreadsheets/d/11q-yV7niuDV-60didZrf4sCASql0HeZy9XUGxUK0rxg/edit?usp=sharing)
+
 
 ## Revisione dello Sprint
 [Commenta aspetti rilevanti del meeting: sezione demo del backlog e discussione successiva al meeting]

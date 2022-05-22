@@ -110,6 +110,7 @@ Durante lo sprint, ci siamo accorti che l'utente aveva la necessità di poter vi
 | ---------- | -------- | --------- | --------- | --------- | --------- |
 | 1 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | Dopo aver cliccato sull'icona dell'utente, vengono mostrate le informazione inerenti all'utente loggato | 7 | 10 |
 
+[Modifica Sprint #1 Backlog e inserisci tabella finale di fine sprint con relativa burndown chart]
 [Riportare variazione del product backlog + commenti inerenti]
 
 ## Retrospettiva dello Sprint

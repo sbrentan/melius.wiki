@@ -70,6 +70,7 @@ In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di 
 ## Obiettivo dello sprint
 L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basilare e funzionale. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
 * Log in / Log out
+* Registrazione
 * Visualizzazione del catalogo
 * Prenotazione di un libro
 
@@ -82,29 +83,24 @@ Il backlog di inizio e fine sprint e le relative burndown charts sono disponibil
 
 ## Test cases
 
-[Test cases Sprint #1](https://docs.google.com/spreadsheets/d/11q-yV7niuDV-60didZrf4sCASql0HeZy9XUGxUK0rxg/edit?usp=sharing)
+La tabella contenente i test cases è disponibile al seguente link: [Test cases Sprint #1](https://docs.google.com/spreadsheets/d/11q-yV7niuDV-60didZrf4sCASql0HeZy9XUGxUK0rxg/edit?usp=sharing)
 
 
 ## Revisione dello Sprint
-[Commenta aspetti rilevanti del meeting: sezione demo del backlog e discussione successiva al meeting]
-In retrospettiva ci siamo accorti che la divisione dei vari branch non è stata ottimale, nello specifico il branch ui senza avere alcuna differenza dal branch dev, era rimasto indietro, per questo motivo abbiamo deciso di eliminarlo e creare un nuovo branch gui da dev aggiornato con la stessa funzione di ui.
-* branch ui --> gui
+In retrospettiva ci siamo accorti che la divisione dei vari branch non è stata ottimale. Nello specifico, il branch "ui" era stato creato troppo presto in contemporanea alla creazione del branch "api". Data l'esigenza di api già sviluppate per poter sviluppare e testare funzioni di user interface, abbiamo deciso di eliminare il branch "ui" e di sostituirlo più avanti con il branch "gui" ad api già ultimate.
 
 ## Raffinazione del Backlog del Prodotto
 Durante lo sprint, ci siamo accorti che l'utente aveva la necessità di poter visualizzare il proprio profilo nel caso in cui volesse vedere le proprie informazioni o le proprie prenotazioni. Quindi abbiamo deciso di ampliare il backlog dello sprint inserendo la seguente user story nei goal dello sprint:
 
 | ID| Nome | User Story | Demo | Importanza | Stima | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
-| 1 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | Dopo aver cliccato sull'icona dell'utente, vengono mostrate le informazione inerenti all'utente loggato | 7 | 10 |
+| 1 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali e i libri ordinati | Dopo aver cliccato sull'icona dell'utente, vengono mostrate le informazione inerenti all'utente loggato | 7 | 10 |
 
 Il backlog di inizio e fine sprint e le relative burndown charts sono disponibili al seguente link:
 [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1CjAxx0l3fHAq7lc2RQblDpH1WABBlxI5ZPnZ-tSSPTI/edit?usp=sharing)
 
-[Riportare variazione del product backlog + commenti inerenti]
-
 ## Retrospettiva dello Sprint
-[commentare conclusione meeting, cosa ha funzionato e cosa no, dinamiche del gruppo, spunti per prossimo sprint]
-In retrospettiva abbiamo notato che la divisione di api da gui é risultata essere controproducente in quanto i due branch erano molto interconnessi tra loro. Inoltre abbiamo potuto notare come la divisione del lavoro non é sempre stata definita chiaramente e per questo cercheremo di dare più peso a questa suddivisone nel prossimo sprint.
+Abbiamo potuto notare come la divisione del lavoro non é sempre stata definita chiaramente e per questo cercheremo di dare più peso a questa suddivisone nel prossimo sprint.
 
 ***
 

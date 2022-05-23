@@ -19,7 +19,7 @@ Il progetto è ideato per facilitare la compravendita di libri usati, agevolando
 # Generale
 
 ## Organizzazione del Repository
-La struttura della repository sarà basata sul design Model-View-Controller (MVC). Questo pattern è ottimale in quanto permette di separare le responsabilità delle varie parti del servizio ed è molto semplice da mantenere. In particolare, si prevede la creazione delle seguenti sottocartelle:
+La struttura della progetto sarà basata sul design Model-View-Controller (MVC). Questo pattern è ottimale in quanto permette di separare le responsabilità delle varie parti del servizio ed è molto semplice da mantenere. In particolare, si prevede la creazione delle seguenti sottocartelle:
 * documents/: – contiene documenti utili (e.g. Milestone #4)
 * app/: – contiene tutte le sottocartelle relative all'applicazione
   * controllers/: – definisce le varie routes e la loro logica

@@ -30,6 +30,8 @@ La struttura della repository sarà basata sul design Model-View-Controller (MVC
   * public/: – contiene tutti i file statici come immagini, fogli di stile e script 
   * views/: – fornisce i template che sono rendirizzati dalle routes del controller
   * app.js – inizializza l'effettiva app e unisce il tutto insieme
+  * index.js – inizializza la connessione al database
+  * package.json – contine tutte le dependencies che l'applicazione richiede
 
 ## Strategia di Branching
 Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte delle feature implementate avranno un loro branch dedicato. Questa tecnica permette lo sviluppo in parallelo di una feature senza compromettere il codice sul main branch che conterrà solo codice funzionante.
@@ -72,9 +74,9 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 * Prenotazione di un libro
 
 ## Sprint Planning
-Dal meeting è emerso che la parte di progettazione e di sviluppo delle API ha la priorità. La progettazione e lo sviluppo di un frontend per il servizio saranno le ultime parti a venire sviluppate. Si prevede alla fine dello Sprint #1 un testing generale del servizio.
+Dal meeting è emerso che la parte di progettazione e di sviluppo delle API ha la priorità. La progettazione e lo sviluppo di un frontend per il servizio saranno le ultime parti a venire sviluppate.
 
-Il backlog dello sprint e la relativa burndown chart sono disponibili al seguente link:
+Il backlog di inizio e fine sprint e le relative burndown charts sono disponibili al seguente link:
 [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1CjAxx0l3fHAq7lc2RQblDpH1WABBlxI5ZPnZ-tSSPTI/edit?usp=sharing)
 
 
@@ -111,7 +113,8 @@ Durante lo sprint, ci siamo accorti che l'utente aveva la necessità di poter vi
 | ---------- | -------- | --------- | --------- | --------- | --------- |
 | 1 | Visualizzazione profilo | Come utente, vorrei poter visualizzare il mio profilo per vedere i miei dati personali o, in particolar modo, i libri ordinati e/o messi in vendita | Dopo aver cliccato sull'icona dell'utente, vengono mostrate le informazione inerenti all'utente loggato | 7 | 10 |
 
-[Modifica Sprint #1 Backlog e inserisci tabella finale di fine sprint con relativa burndown chart]
+Il backlog di inizio e fine sprint e le relative burndown charts sono disponibili al seguente link:
+[Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1CjAxx0l3fHAq7lc2RQblDpH1WABBlxI5ZPnZ-tSSPTI/edit?usp=sharing)
 
 [Riportare variazione del product backlog + commenti inerenti]
 

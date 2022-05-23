@@ -104,7 +104,7 @@ Il backlog di inizio e fine sprint e le relative burndown charts sono disponibil
 
 ## Retrospettiva dello Sprint
 [commentare conclusione meeting, cosa ha funzionato e cosa no, dinamiche del gruppo, spunti per prossimo sprint]
-In retrospettiva abbiamo notato che la divisione di api da gui é risultata essere controproducente in quanto i due branch erano molto interconnessi tra loro.
+In retrospettiva abbiamo notato che la divisione di api da gui é risultata essere controproducente in quanto i due branch erano molto interconnessi tra loro. Inoltre abbiamo potuto notare come la divisione del lavoro non é sempre stata definita chiaramente e per questo cercheremo di dare più peso a questa suddivisone nel prossimo sprint.
 
 ***
 

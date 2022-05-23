@@ -28,7 +28,7 @@ La struttura della progetto sarà basata sul design Model-View-Controller (MVC).
   * middlewares/: – processa le richieste prima che vengano gestite dai controller
   * models/: – rappresenta i dati e implementa la logica per gestirli
   * public/: – contiene tutti i file statici come immagini, fogli di stile e script 
-  * views/: – fornisce i template che sono rendirizzati dalle routes del controller
+  * views/: – fornisce i template che sono reindirizzati dalle routes del controller
   * app.js – inizializza l'effettiva app e unisce il tutto insieme
   * index.js – inizializza la connessione al database
   * package.json – contine tutte le dependencies che l'applicazione richiede

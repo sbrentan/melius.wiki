@@ -81,23 +81,6 @@ Il backlog di inizio e fine sprint e le relative burndown charts sono disponibil
 
 
 ## Test cases
-* Tutti i metodi che richiedono autenticazione e i corretti permessi devono rispondere con errore 401 Non autorizzato in caso di token non valido o mancante
-* POST /api/login con token errato o assente => 401
-* GET /api/users => array di utenti in formato json
-* POST /api/users con alcuni parametri mancanti => 400 richiesta errata
-* GET /api/users/:id => utente in formato json
-* GET-PUT-DELETE /api/users/:id con id errato => 404 utente non trovato
-* GET /api/users/:id/reservations => array di utenti in formato json
-* GET /api/users/:id/reservations/:id => utente in formato json
-* GET-DELETE /api/users/:uid/reservations/:rid con uid errato => 404 utente non trovato
-* GET-DELETE /api/users/:uid/reservations/:rid con rid errato => 404 prenotazione non trovata
-* GET /api/books => array di libri in formato json
-* POST /api/books con alcuni parametri mancanti => 400 richiesta errata
-* GET /api/books/:id => libro in formato json
-* GET-PUT-DELETE /api/books/:id con id errato => 404 libro non trovato
-* GET /api/copies => array di copie di libri in formato json
-* GET /api/copies/:id => copia di libro in formato json
-* GET-PUT-DELETE /api/copies/:id con id errato => 404 copie di libro non trovata
 
 [Test cases Sprint #1](https://docs.google.com/spreadsheets/d/11q-yV7niuDV-60didZrf4sCASql0HeZy9XUGxUK0rxg/edit?usp=sharing)
 

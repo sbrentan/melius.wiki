@@ -87,6 +87,7 @@ Il backlog di inizio e fine sprint e le relative burndown charts sono disponibil
 
 ## Revisione dello Sprint
 [Commenta aspetti rilevanti del meeting: sezione demo del backlog e discussione successiva al meeting]
+In retrospettiva ci siamo accorti che la divisione dei vari branch non è stata ottimale, nello specifico il branch ui senza avere alcuna differenza dal branch dev, era rimasto indietro, per questo motivo abbiamo deciso di eliminarlo e creare un nuovo branch gui da dev aggiornato con la stessa funzione di ui.
 * branch ui --> gui
 
 ## Raffinazione del Backlog del Prodotto
@@ -103,6 +104,7 @@ Il backlog di inizio e fine sprint e le relative burndown charts sono disponibil
 
 ## Retrospettiva dello Sprint
 [commentare conclusione meeting, cosa ha funzionato e cosa no, dinamiche del gruppo, spunti per prossimo sprint]
+In retrospettiva abbiamo notato che la divisione di api da gui é risultata essere controproducente in quanto i due branch erano molto interconnessi tra loro.
 
 ***
 

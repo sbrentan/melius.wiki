@@ -107,7 +107,7 @@ Abbiamo potuto notare come la divisione del lavoro non é sempre stata definita 
 # Sprint #2
 
 ## Obiettivo dello sprint
-L'obbiettivo del secondo sprint è quello di migliorare l'interazione dell'utente con il sito. Inoltre si prevede l'implementazione di moduli per "facilitare" le operazioni degli amministratori. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
+L'obbiettivo del secondo sprint è quello di migliorare l'interazione dell'utente con il sito. Inoltre si ha la necessità di implementare dei moduli per "facilitare" le operazioni degli amministratori. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
 * Form per la richiesta di informazioni
 * Modifica profilo
 * Visualizzazione dettaglio libro
@@ -128,14 +128,14 @@ La tabella contenente i test cases per il secondo sprint è disponibile al segue
 
 
 ## Revisione dello Sprint
-Data l'esigenza di dover testare se le API fossero corrette o meno abbiamo creato il branch test e implementato i vari metodi. Inoltre si è discusso molto sulle modifiche da portare al sito per rendere il servizio molto più user-friendly e intuitivo per tutti. Dai vari meeting non sono emersi altri aspetti rilevanti da riportare.
+Data l'esigenza di dover testare se le API fossero corrette o meno abbiamo creato il branch test e implementato i vari metodi. Inoltre si è discusso molto sulle modifiche da portare al sito per rendere il servizio molto più user-friendly e intuitivo per tutti. Sono anche state revisionate alcune API per poter eseguire i test e miglioramenti della UI.
 
 ## Raffinazione del Backlog del Prodotto
 Durante il secondo sprint, ci siamo accorti che il servizio necessitava di migliorie generali per rendere più user-friendly e intuitiva l'interazione con il servizio offerto. Quindi abbiamo deciso di ampliare il backlog dello sprint inserendo o modificando le seguenti user story:
 
 | ID| Nome | User Story | Demo | Importanza | Stima | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
-| 1 | Elimina profilo | Come utente, vorrei poter eliminare il mio profilo in caso di inattività o fine d'uso del servizio  | Dopo avver cliccato sul link del profilo, si clicca il pulsante Elimina Profilo e si conferma l'azione | 3 | 4 |
+| 1 | Elimina profilo | Come utente, vorrei poter eliminare il mio profilo in caso di inattività o fine d'uso del servizio  | Dopo avver cliccato sul link del profilo, si clicca il pulsante Elimina Profilo e si conferma l'azione | 3 | 8 |
 
 * Visualizzazione dettaglio libro --> Aggiunta della disponibilità delle copie rimaste e genere del libro
 

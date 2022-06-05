@@ -107,7 +107,7 @@ Abbiamo potuto notare come la divisione del lavoro non é sempre stata definita 
 # Sprint #2
 
 ## Obiettivo dello sprint
-L'obbiettivo del secondo sprint è quello di migliorare l'interazione dell'utente con il sito. Inoltre si prevede l'implemntazione di moduli per "facilitare" le operazioni degli amministratori. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
+L'obbiettivo del secondo sprint è quello di migliorare l'interazione dell'utente con il sito. Inoltre si prevede l'implementazione di moduli per "facilitare" le operazioni degli amministratori. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
 * Form per la richiesta di informazioni
 * Modifica profilo
 * Visualizzazione dettaglio libro

@@ -77,7 +77,7 @@ L'obbiettivo del primo sprint è quello di fornire all'utente un servizio basila
 ## Sprint Planning
 Dal meeting è emerso che la parte di progettazione e di sviluppo delle API ha la priorità. La progettazione e lo sviluppo di un frontend per il servizio saranno le ultime parti a venire sviluppate.
 
-Il backlog di inizio e fine sprint e le relative burndown charts sono disponibili al seguente link:
+Il backlog di inizio e fine del primo sprint e le relative burndown charts sono disponibili al seguente link:
 [Sprint #1 Backlog](https://docs.google.com/spreadsheets/d/1CjAxx0l3fHAq7lc2RQblDpH1WABBlxI5ZPnZ-tSSPTI/edit?usp=sharing)
 
 
@@ -104,4 +104,57 @@ Abbiamo potuto notare come la divisione del lavoro non é sempre stata definita 
 
 ***
 
+# Sprint #2
+
+## Obiettivo dello sprint
+L'obbiettivo del secondo sprint è quello di migliorare l'interazione dell'utente con il sito. Inoltre si prevede l'implemntazione di moduli per "facilitare" le operazioni degli amministratori. In particolare, quindi, si prevede la progettazione e lo sviluppo di:
+* Form per la richiesta di informazioni
+* Modifica profilo
+* Dashboard per la gestione di utenti, libri e copie
+* Gestione degli errori
+* Unit testing delle API
+
+## Sprint Planning
+Dal meeting è emerso che, essendo la parte di API sviluppata e conclusa, l'obbiettivo per questo secondo sprint verte sulla gestione dell'interfaccia grafica per permettere all'utente di poter interagire al meglio con il servizio. Inoltre, è venuto a galla che gli amministratori necessitano di una dashboard per poter gestire il tutto al meglio, senza ogni volta dover interrogare il database. Si prevede una gestione generale degli errori con un feedback visivo.
+
+Il backlog di inizio e fine del secondo sprint e le relative burndown charts sono disponibili al seguente link:
+[Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/15h6UthssAzyYyCNLAuqLyMbeYsWfxGxow0E6_rdBZic/edit?usp=sharing)
+
+
+## Test cases
+
+La tabella contenente i test cases per il secondo sprint è disponibile al seguente link: [Test cases Sprint #2](https://docs.google.com/spreadsheets/d/1JZ9bWkfZElbcmUHb1goadOwO9fCZKrATtGBujju6-cY/edit?usp=sharing)
+
+
+## Revisione dello Sprint
+Data l'esigenza di dover testare se le API fossero corrette o meno abbiamo creato il branch test e implementato i vari metodi. Inoltre si è discusso molto sulle modifiche da portare al sito per rendere il servizio molto più user-friendly e intuitivo per tutti. Dai vari meeting non sono emersi altri aspetti rilevanti da riportare.
+
+## Raffinazione del Backlog del Prodotto
+Durante il secondo sprint, ci siamo accorti che il servizio necessitava di migliorie generali per rendere più user-friendly e intuitiva l'interazione con il servizio offerto. Quindi abbiamo deciso di ampliare il backlog dello sprint inserendo o modificando le seguenti user story:
+
+| ID| Nome | User Story | Demo | Importanza | Stima | 
+| ---------- | -------- | --------- | --------- | --------- | --------- |
+| 1 | Elimina profilo | Come utente, vorrei poter eliminare il mio profilo in caso di inattività o fine d'uso del servizio  | Dopo avver cliccato sul link del profilo, si clicca il pulsante Elimina Profilo e si conferma l'azione | 3 | 4 |
+
+* Visualizzazione dettaglio libro --> Aggiunta della disponibilità delle copie rimaste e genere del libro
+
+Il backlog di inizio e fine del secondo sprint e le relative burndown charts sono disponibili al seguente link:
+[Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/15h6UthssAzyYyCNLAuqLyMbeYsWfxGxow0E6_rdBZic/edit?usp=sharing)
+
+## Retrospettiva dello Sprint
+In retrospettiva ci siamo accorti che abbiamo gestito molto meglio il lavoro sui vari branch. Le tecniche di communicazione tra i vari membri del team sono migliorate e il carico di lavoro assegnato ad ognuno è stato proporzionato in maniera equa. Inoltre, ci siamo resi conto che la parte di API poteva essere tranquillamente divisa nei due sprint e non essere implementata interamente nel primo sprint, in quanto parte più corposa e complessa da progettare e sviluppare.
+
+***
+
+# Sezione Finale
+
+## Diagramma di deploy
+
+## CI / CD
+continuos integration, deployment
+
+## Stack tecnologico utilizzato
+moduli software utilizzati 
+
+## Conclusioni
 

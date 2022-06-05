@@ -143,7 +143,7 @@ Il backlog di inizio e fine del secondo sprint e le relative burndown charts son
 [Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/15h6UthssAzyYyCNLAuqLyMbeYsWfxGxow0E6_rdBZic/edit?usp=sharing)
 
 ## Retrospettiva dello Sprint
-In retrospettiva ci siamo accorti che abbiamo gestito molto meglio il lavoro sui vari branch. Le tecniche di communicazione tra i vari membri del team sono migliorate e il carico di lavoro assegnato ad ognuno è stato proporzionato in maniera equa. Inoltre, ci siamo resi conto che la parte di API poteva essere tranquillamente divisa nei due sprint e non essere implementata interamente nel primo sprint, in quanto parte più corposa e complessa da progettare e sviluppare.
+In retrospettiva ci siamo accorti che abbiamo gestito molto meglio il lavoro sui vari branch. Le tecniche di communicazione tra i vari membri del team sono migliorate e il carico di lavoro assegnato ad ognuno è stato proporzionato in maniera equa.
 
 ***
 

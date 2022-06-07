@@ -13,6 +13,7 @@ Il progetto è ideato per facilitare la compravendita di libri usati, agevolando
 
 ## Links utili
 * [Swagger API](https://app.swaggerhub.com/apis-docs/sbrentan/Melius/1.0.0)
+* [Heroku](https://melius-is2.herokuapp.com/)
 
 ***
 

@@ -12,7 +12,7 @@
 Il progetto è ideato per facilitare la compravendita di libri usati, agevolando gli studenti nella ricerca e nell’acquisto dei libri di testo per il nuovo anno scolastico. Si prevede come obiettivo la realizzazione di un servizio web per ottimizzare il processo di compravendita di libri usati per una scuola. Il servizio proposto offre la possibilità di poter preordinare i vari libri, mentre la raccolta dei libri, la vendita e la consegna dei soldi verrà gestita dai responsabili direttamente all’interno del complesso scolastico. Il prezzo dei libri varia in base alla condizione dell’usato.
 
 ## Links utili
-* [Swagger API](https://app.swaggerhub.com/apis-docs/sbrentan/Melius/1.0.0)
+* [Swagger API](https://app.swaggerhub.com/apis-docs/sbrentan/Melius/1.2.0)
 * [Heroku](https://melius-is2.herokuapp.com/)
 
 ***
@@ -180,8 +180,8 @@ Per quanto riguarda i moduli software utilizzati:
   * mongodb – modulo per l'interazione con il database
   * mongoose – modulo che utilizza mongodb per interagire con il database 
 
-Per vedere le versioni utilizzate, consultare ```package.json```. Inoltre, se si desidera testare il progetto in locale, fare riferimento alle instruzione del readme.
+Per vedere le versioni utilizzate, consultare ```package.json```. Inoltre, se si desidera testare il progetto in locale, fare riferimento alle istruzioni contenute nel readme.
 
 ## Conclusione
 
-In conclusione, il progetto ci ha aiutato a migliorare dal punto di vista collaborativo in quanto il lavoro di squadra è stato il perno attorno al quale girava il tutto. Nonostante tutte le difficoltà ricoscontrate (e.g. creazione di branch inutilizzati con conseguenza la loro eliminazione, merge che creavano conflitti con il codice altrui e così via) siamo riusciti a concludere e a fornire un servizio web del tutto funzionante e di questo ne andiamo molto fieri. Sicuramente questo progetto ci ha fornito delle basi e concetti che mancavano (dal progettare allo sviluppare in team) e diventerà un mezzo di spunto per il futuro da cui partire per sviluppare nuove idee.
+In conclusione, il progetto ci ha aiutato molto dal punto di vista collaborativo. Nonostante tutte le difficoltà ricoscontrate (e.g. creazione di branch inutilizzati, merge che creavano conflitti con il codice altrui e deployment dell'applicazione su heroku) siamo riusciti a concludere e a fornire un servizio web del tutto funzionante. Di ciò ne andiamo molto fieri e questo ci servirà da spunto per il futuro.

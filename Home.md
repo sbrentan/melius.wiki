@@ -44,7 +44,7 @@ In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di 
 * 1 = priorità più bassa
 * più il valore cresce, più l'item è considerato importante
 
-| ID| Nome | User Story | Demo | Importanza | Stima | 
+| ID| Nome | User Story | Demo | Importanza | Stima (h) | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
 | 1 | Log in | Come utente, vorrei potermi registrare o accedere al servizio per sfruttare tutte le sue funzionalità | Dal form di registrazione / login, dopo aver inserito le informazioni richieste e aver premuto il pulsante Registra / Login, vengo rediretto alla homepage da loggato | 9 | 23 |
 | 2 | Log out | Come utente, vorrei potermi disconnettere dal sito in sicurezza, così che i miei dati restino al sicuro | Tramite il pulsante Esci mi disconnetto dal servizio da qualsiasi pagina | 7 | 5 |

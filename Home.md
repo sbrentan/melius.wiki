@@ -112,7 +112,7 @@ L'obbiettivo del secondo sprint è quello di migliorare l'interazione dell'utent
 * Modifica profilo
 * Visualizzazione dettaglio libro
 * Dashboard per la gestione di utenti, libri e copie
-* Gestione degli errori
+* Gestione degli errori (i.e. gestione test cases)
 * Unit testing delle API
 
 ## Sprint Planning

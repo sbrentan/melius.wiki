@@ -140,7 +140,6 @@ Durante il secondo sprint, ci siamo accorti che il servizio necessitava di migli
 
 
 * Visualizzazione dettaglio libro --> Aggiunta della disponibilità delle copie rimaste e prezzo di partenza
-* Completamento dei test cases dello sprint #1 + test cases sprint #2
 
 Il backlog di inizio e fine del secondo sprint e le relative burndown charts sono disponibili al seguente link:
 [Sprint #2 Backlog](https://docs.google.com/spreadsheets/d/15h6UthssAzyYyCNLAuqLyMbeYsWfxGxow0E6_rdBZic/edit?usp=sharing)

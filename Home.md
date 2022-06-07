@@ -153,6 +153,9 @@ In retrospettiva ci siamo accorti che abbiamo gestito molto meglio il lavoro sui
 
 ## Diagramma di deploy
 
+![Diagramma deploy drawio](https://user-images.githubusercontent.com/59065112/172366745-78c665b2-f85b-4673-9b22-d9d397bb0e80.png)
+
+
 ## CI / CD
 continuos integration, deployment
 

@@ -136,6 +136,8 @@ Durante il secondo sprint, ci siamo accorti che il servizio necessitava di migli
 | ID| Nome | User Story | Demo | Importanza | Stima | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
 | 1 | Elimina profilo | Come utente, vorrei poter eliminare il mio profilo in caso di inattività o fine d'uso del servizio  | Dopo avver cliccato sul link del profilo, si clicca il pulsante Elimina Profilo e si conferma l'azione | 3 | 8 |
+| 2 | Test cases | Come utente, vorrei ricevere feedback visivi in caso di successo o fallimento di un'operazione  | Dopo aver svolto certe operazioni, compare un popup che mi informa del successo o del fallimento della stess | 10 | 9 |
+
 
 * Visualizzazione dettaglio libro --> Aggiunta della disponibilità delle copie rimaste e prezzo di partenza
 * Completamento dei test cases dello sprint #1 + test cases sprint #2

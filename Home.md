@@ -159,7 +159,8 @@ In retrospettiva ci siamo accorti che abbiamo gestito molto meglio il lavoro sui
 
 
 ## CI / CD
-continuos integration, deployment
+
+Alla struttura base del progetto abbiamo aggiunto una cartella ```.github``` contenente il workflow da eseguire ad ogni push sul branch main. In particolare il workflow si occupa di eseguire i vari test sulle api tramite jest e infine esegue il deployment dell'applicazione su heroku.
 
 ## Stack tecnologico utilizzato
 
@@ -168,6 +169,8 @@ Per quanto riguarda i moduli software utilizzati:
 * NodeJS
   * body-parser – modulo per la gestione del body delle richieste
   * dotenv – modulo per la gestione di variabili d'ambiente
+  * supertest – modulo utilizzato per testare le api 
+  * supertest-session – modulo utilizzato per testare le api
   * jest – modulo per la gestione dei vari test cases
   * ejs – modulo per la gestione di pagine dinamiche
   * express – web framework utilizzato
@@ -177,11 +180,7 @@ Per quanto riguarda i moduli software utilizzati:
   * mongodb – modulo per l'interazione con il database
   * mongoose – modulo che utilizza mongodb per interagire con il database 
 
-Per vedere le versioni utilizzate, consultare ```package.json```. Inoltre, se si desidera testare il progetto in locale, installare le dependencies tramite il comando:
-
-```
-npm install package.json
-```
+Per vedere le versioni utilizzate, consultare ```package.json```. Inoltre, se si desidera testare il progetto in locale, fare riferimento alle instruzione del readme.
 
 ## Conclusione
 

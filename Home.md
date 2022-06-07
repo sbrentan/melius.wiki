@@ -35,7 +35,7 @@ La struttura della progetto sarà basata sul design Model-View-Controller (MVC).
 * config.js – contine tutte le variabili di configurazione 
 
 ## Strategia di Branching
-Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte delle feature implementate avranno un loro branch dedicato. Questa tecnica permette lo sviluppo in parallelo di una feature senza compromettere il codice sul main branch che conterrà solo codice funzionante.
+Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte delle feature implementate avranno un loro branch dedicato. Questa tecnica permette lo sviluppo in parallelo di una feature senza compromettere il codice sul main branch che conterrà solo codice testato e funzionante (i.e. versioni rilasciate).
 
 ## Backlog del Prodotto
 In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di demo e di stima.

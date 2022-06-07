@@ -168,6 +168,7 @@ Per quanto riguarda i moduli software utilizzati:
 * NodeJS
   * body-parser – modulo per la gestione del body delle richieste
   * dotenv – modulo per la gestione di variabili d'ambiente
+  * jest – modulo per la gestione dei vari test cases
   * ejs – modulo per la gestione di pagine dinamiche
   * express – web framework utilizzato
   * express-session – modulo per la gestione della sessione

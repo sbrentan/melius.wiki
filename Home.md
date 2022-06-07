@@ -161,7 +161,25 @@ In retrospettiva ci siamo accorti che abbiamo gestito molto meglio il lavoro sui
 continuos integration, deployment
 
 ## Stack tecnologico utilizzato
-moduli software utilizzati 
 
-## Conclusioni
+Per quanto riguarda i moduli software utilizzati:
 
+* NodeJS
+  * body-parser – modulo per la gestione del body delle richieste
+  * ejs – modulo per la gestione di pagine dinamiche
+  * express – web framework utilizzato
+  * express-session – modulo per la gestione della sessione
+  * jsonwebtoken – modulo per la gestione dell'autenticazione, in particolare creazione di token
+  * md5 – modulo per cifrare dati sensibili (i.e. password)
+  * mongodb – modulo per l'interazione con il database
+  * mongoose – modulo che utilizza mongodb per interagire con il database 
+
+Per vedere le versioni utilizzate, consultare ```package.json```. Inoltre, se si desidera testare il progetto in locale, installare le dependencies tramite il comando:
+
+```
+npm install package.json
+```
+
+## Conclusione
+
+In conclusione, il progetto ci ha aiutato a migliorare dal punto di vista collaborativo in quanto il lavoro di squadra è stato il perno attorno al quale girava il tutto. Nonostante tutte le difficoltà ricoscontrate (e.g. creazione di branch inutilizzati con conseguenza la loro eliminazione, merge che creavano conflitti con il codice altrui e così via) siamo riusciti a concludere e a fornire un servizio web del tutto funzionante e di questo ne andiamo molto fieri. Sicuramente questo progetto ci ha fornito delle basi e concetti che mancavano (dal progettare allo sviluppare in team) e diventerà un mezzo di spunto per il futuro da cui partire per sviluppare nuove idee.

@@ -30,8 +30,9 @@ La struttura della progetto sarà basata sul design Model-View-Controller (MVC).
   * public/: – contiene tutti i file statici come immagini, fogli di stile e script 
   * views/: – fornisce i template che sono reindirizzati dalle routes del controller
   * app.js – inizializza l'effettiva app e unisce il tutto insieme
-  * index.js – inizializza la connessione al database
-  * package.json – contiene tutte le dependencies che l'applicazione richiede
+* index.js – inizializza la connessione al database
+* package.json – contiene tutte le dependencies che l'applicazione richiede
+* config.js – contine tutte le variabili di configurazione 
 
 ## Strategia di Branching
 Si prevede di utilizzare un Feature Branch Workflow in modo che la maggior parte delle feature implementate avranno un loro branch dedicato. Questa tecnica permette lo sviluppo in parallelo di una feature senza compromettere il codice sul main branch che conterrà solo codice funzionante.

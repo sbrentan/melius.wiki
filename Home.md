@@ -42,7 +42,7 @@ In questa sezione, viene ampliato il backlog del prodotto, inserendo i campi di 
 
 **N.B.** Il campo importanza nel backlog del prodotto è stato inteso nel seguente modo:
 * 1 = priorità più bassa
-* 10 = priorità più alta
+* più il valore cresce, più l'item è considerato importante
 
 | ID| Nome | User Story | Demo | Importanza | Stima | 
 | ---------- | -------- | --------- | --------- | --------- | --------- |
